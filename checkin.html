@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CheckIn | robinhoodarmy.com</title>  <link rel="icon" type="image/png" href="assets/rha-icon.png">  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="checkin.css">
+</head>
+<body>
+  <!-- ─── NAVBAR ─── -->
+  <nav>
+    <div class="nav-logo">
+      <a href="index.html"><img src="assets/rha-main.png" alt="Robin Hood Army"></a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="mission-sankalp-78.html">Mission Sankalp 78</a></li>
+      <li><a href="volunteer-book.html">Book Slot</a></li>
+      <li><a href="checkin.html">CheckIn</a></li>
+      <li><a href="dashboard/index.html">Calendar</a></li>
+      <li><a href="auth.html">Login</a></li>
+      <li><a href="join-now.html" class="cta-nav">Join Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- ─── CHECKIN DRIVE HERO ─── -->
+  <section class="checkin-drive-hero">
+    <div class="checkin-hero-content">
+      <h1>Check-In to your RHA Drive</h1>
+      <p>Check-In by uploading a selfie of your drive and unlock badges that you can share with your friends</p>
+      <button class="btn" id="scrollToForm">Check-In Now</button>
+    </div>
+    
+    <div class="badge-grid">
+      <div class="badge-item">
+        <div class="badge-icon">⭐</div>
+        <h4>CADET</h4>
+        <p>1 Drive</p>
+      </div>
+      <div class="badge-item">
+        <div class="badge-icon">🥋</div>
+        <h4>NINJA</h4>
+        <p>10 Drives</p>
+      </div>
+      <div class="badge-item">
+        <div class="badge-icon">⚔️</div>
+        <h4>GLADIATOR</h4>
+        <p>50 Drives</p>
+      </div>
+      <div class="badge-item">
+        <div class="badge-icon">👑</div>
+        <h4>CENTURION</h4>
+        <p>100 Drives</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── RECENT CHECKINS ─── -->
+  <section class="recent-checkins">
+    <div class="section-header">
+      <h2>Your fellow Robins are Checking-In across the world</h2>
+      <div class="checkin-stats">
+        <div class="stat-box">
+          <p class="stat-number" id="totalRobins">0</p>
+          <p class="stat-label">Robins Checked-In</p>
+        </div>
+        <div class="stat-box">
+          <p class="stat-number" id="totalMeals">0</p>
+          <p class="stat-label">Meals Served</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="checkin-gallery" id="checkinGallery">
+      <!-- Gallery items will be loaded here -->
+    </div>
+  </section>
+
+  <!-- ─── CHECKIN FORM ─── -->
+  <section class="checkin-form-section" id="checkinFormSection">
+    <div class="checkin-form">
+      <h2>Submit Your Check-In</h2>
+      
+      <div class="success-msg" id="successMsg">
+        ✅ Check-In submitted successfully!
+      </div>
+
+      <form id="checkinForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="your.email@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+91 9876543210" required>
+          </div>
+
+          <div class="form-group">
+            <label for="city">City</label>
+            <input type="text" id="city" placeholder="Your city" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="checkinDate">Check-In Date</label>
+            <input type="date" id="checkinDate" required>
+          </div>
+
+          <div class="form-group">
+            <label for="hours">Hours Contributed</label>
+            <input type="number" id="hours" min="1" placeholder="Number of hours" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="meals">Meals Served</label>
+            <input type="number" id="meals" min="0" placeholder="Number of meals" required>
+          </div>
+
+          <div class="form-group">
+            <label for="activity">Activity Type</label>
+            <select id="activity" required>
+              <option value="">Select activity type</option>
+              <option value="Food Distribution">Food Distribution</option>
+              <option value="Community Outreach">Community Outreach</option>
+              <option value="Event Coordination">Event Coordination</option>
+              <option value="Teaching">Teaching</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row full">
+          <div class="form-group full-width">
+            <label for="notes">Notes</label>
+            <textarea id="notes" placeholder="Share your experience..."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-large" style="width: 100%;">Submit Check-In</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ─── CHECK-IN HIGHLIGHTS ─── -->
+  <section class="checkin-highlights">
+    <h2>Check-In Highlights</h2>
+    <p>Top 10 cities with Check-Ins over the last 7 days</p>
+    
+    <div class="highlights-grid" id="highlightsGrid">
+      <!-- Will be populated by JavaScript -->
+    </div>
+
+    <div class="city-dropdown">
+      <label>Look up any city</label>
+      <select id="cityDropdown">
+        <option value="">Choose</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- ─── LEADERBOARD ─── -->
+  <section class="leaderboard-section">
+    <h2>Top Volunteers</h2>
+    <div class="leaderboard" id="leaderboardList"></div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <img src="assets/rha-main.png" alt="Robin Hood Army">
+    <p>A zero-fund, volunteer-driven nonprofit that donates food to the less fortunate by collecting surplus food from restaurants and communities.</p>
+    <p class="footer-copy">© 2026 Robin Hood Army. All Rights Reserved.</p>
+  </footer>
+
+  <!-- ─── WHATSAPP FAB ─── -->
+  <a href="https://api.whatsapp.com/send/?phone=918971966164" class="whatsapp-fab" target="_blank">💬</a>
+
+  <script src="script.js"></script>
+  <script src="checkin.js"></script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+/* ─── JOIN NOW PAGE STYLES ─── */
+.join-hero {
+  background: linear-gradient(135deg, #1a5f3f 0%, #2d8659 100%);
+  color: #fff;
+  padding: 7rem 5%;
+  text-align: center;
+}
+
+.join-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.join-hero p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  opacity: 0.95;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.8;
+}
+
+.join-cta {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.join-cta a {
+  display: inline-block;
+  padding: 1.1rem 2.5rem;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.join-cta .btn-primary {
+  background: #fff;
+  color: #1a5f3f;
+}
+
+.join-cta .btn-primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* ─── WHY JOIN SECTION ─── */
+.why-join {
+  background: #fff;
+  padding: 6rem 5%;
+}
+
+.why-join h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 900;
+  color: #1c1c1c;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.why-join > p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 3rem;
+  font-size: 1.05rem;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+}
+
+.why-card {
+  padding: 2.5rem;
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #1a5f3f;
+  transition: all 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(26, 95, 63, 0.15);
+}
+
+.why-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.why-card h3 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1c1c1c;
+  margin-bottom: 0.8rem;
+}
+
+.why-card p {
+  color: #666;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* ─── OPPORTUNITIES SECTION ─── */
+.opportunities {
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  padding: 6rem 5%;
+}
+
+.opportunities h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 900;
+  color: #1c1c1c;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.opportunities > p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 3rem;
+  font-size: 1.05rem;
+}
+
+.opp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.opp-card {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.opp-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(26, 95, 63, 0.15);
+}
+
+.opp-number {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #1a5f3f;
+  margin-bottom: 0.5rem;
+}
+
+.opp-card h3 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #1c1c1c;
+  margin-bottom: 1rem;
+}
+
+.opp-card p {
+  color: #666;
+  line-height: 1.7;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.opp-features {
+  list-style: none;
+  padding: 0;
+}
+
+.opp-features li {
+  padding: 0.5rem 0;
+  color: #666;
+  font-size: 0.9rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.opp-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #1a5f3f;
+  font-weight: 800;
+}
+
+/* ─── IMPACT SECTION ─── */
+.impact-section {
+  background: #fff;
+  padding: 6rem 5%;
+}
+
+.impact-section h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 900;
+  color: #1c1c1c;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.impact-item {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  border-radius: 12px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.impact-item:hover {
+  border-color: #1a5f3f;
+  transform: translateY(-8px);
+}
+
+.impact-number {
+  font-family: "Playfair Display", serif;
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #1a5f3f;
+  margin-bottom: 0.5rem;
+}
+
+.impact-label {
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 600;
+}
+
+/* ─── HOW TO JOIN SECTION ─── */
+.how-to-join {
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  padding: 6rem 5%;
+}
+
+.how-to-join h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 900;
+  color: #1c1c1c;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.step-card {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  position: relative;
+  text-align: center;
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #1a5f3f 0%, #2d8659 100%);
+  color: #fff;
+  border-radius: 50%;
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.step-card h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #1c1c1c;
+  margin-bottom: 0.8rem;
+}
+
+.step-card p {
+  color: #666;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* ─── TESTIMONIALS SECTION ─── */
+.testimonials {
+  background: #fff;
+  padding: 6rem 5%;
+}
+
+.testimonials h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 900;
+  color: #1c1c1c;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.testimonials > p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 3rem;
+  font-size: 1.05rem;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.testimonial-card {
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border-left: 5px solid #1a5f3f;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(26, 95, 63, 0.15);
+}
+
+.testimonial-text {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.testimonial-author {
+  color: #1a5f3f;
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.testimonial-role {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+/* ─── FINAL CTA SECTION ─── */
+.final-cta {
+  background: linear-gradient(135deg, #1a5f3f 0%, #2d8659 100%);
+  color: #fff;
+  padding: 6rem 5%;
+  text-align: center;
+}
+
+.final-cta h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+}
+
+.final-cta p {
+  font-size: 1.15rem;
+  margin-bottom: 2.5rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.8;
+}
+
+.final-cta .btn {
+  background: #fff;
+  color: #1a5f3f;
+  padding: 1.2rem 3rem;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 980px) {
+  .join-hero {
+    padding: 4rem 5%;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .opp-grid {
+    grid-template-columns: 1fr;
+  }
+}

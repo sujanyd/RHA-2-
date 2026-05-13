@@ -1,0 +1,483 @@
+/* ─── CHECKIN DRIVE HERO ─── */
+.checkin-drive-hero {
+  background: linear-gradient(135deg, #1a5f3f 0%, #2d8659 100%);
+  color: #fff;
+  padding: 5rem 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.checkin-hero-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.checkin-hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.badge-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.badge-item {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.badge-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-8px);
+}
+
+.badge-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.badge-item h4 {
+  font-weight: 900;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge-item p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+@media (max-width: 980px) {
+  .checkin-drive-hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* ─── RECENT CHECKINS SECTION ─── */
+.recent-checkins {
+  background: #fff;
+  padding: 6rem 5%;
+}
+
+.section-header {
+  text-align: left;
+  margin-bottom: 4rem;
+}
+
+.section-header h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 900;
+  color: #1c1c1c;
+  margin-bottom: 2rem;
+}
+
+.checkin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.stat-box {
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 2px solid #e0d5c7;
+  text-align: center;
+}
+
+.stat-number {
+  font-family: "Playfair Display", serif;
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #1a5f3f;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ─── CHECKIN GALLERY ─── */
+.checkin-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f0e8df;
+  aspect-ratio: 1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(26, 95, 63, 0.15);
+}
+
+.gallery-image {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+}
+
+.gallery-item h4 {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  color: #1c1c1c;
+  font-weight: 800;
+  font-size: 1.1rem;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.gallery-item p {
+  position: absolute;
+  bottom: 0.3rem;
+  right: 1rem;
+  color: #999;
+  font-size: 0.8rem;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+}
+
+/* ─── CHECKIN FORM SECTION ─── */
+.checkin-form-section {
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  padding: 6rem 5%;
+}
+
+.checkin-form {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 3.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.08);
+}
+
+.checkin-form h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #1c1c1c;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.success-msg {
+  background: #e8f5e9;
+  border-left: 5px solid #27ae60;
+  color: #2e7d32;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  display: none;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.success-msg.show {
+  display: block;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-row.full {
+  grid-template-columns: 1fr;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 700;
+  color: #1c1c1c;
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.85rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.95rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #1a5f3f;
+  box-shadow: 0 0 0 4px rgba(26, 95, 63, 0.08);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+/* ─── CHECKIN HIGHLIGHTS ─── */
+.checkin-highlights {
+  background: #fff;
+  padding: 6rem 5%;
+}
+
+.checkin-highlights h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #1c1c1c;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.checkin-highlights > p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 3rem;
+  font-size: 1.05rem;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  border-radius: 12px;
+  border-left: 5px solid #1a5f3f;
+  transition: all 0.3s ease;
+}
+
+.highlight-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(26, 95, 63, 0.15);
+}
+
+.highlight-rank {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #1a5f3f;
+  min-width: 60px;
+}
+
+.highlight-content h4 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #1c1c1c;
+  margin-bottom: 0.3rem;
+}
+
+.highlight-content p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.city-dropdown {
+  text-align: center;
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.city-dropdown label {
+  display: block;
+  font-weight: 700;
+  color: #1c1c1c;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.city-dropdown select {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+/* ─── LEADERBOARD SECTION ─── */
+.leaderboard-section {
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  padding: 6rem 5%;
+}
+
+.leaderboard-section h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #1c1c1c;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.leaderboard {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.leaderboard-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  border-left: 5px solid #1a5f3f;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.leaderboard-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(26, 95, 63, 0.1);
+}
+
+.rank-badge {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #1a5f3f;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f9f5f0 0%, #f0e8df 100%);
+  border-radius: 12px;
+}
+
+.contributor-info {
+  flex: 1;
+  margin-left: 2rem;
+}
+
+.contributor-info h3 {
+  font-weight: 800;
+  color: #1c1c1c;
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.contributor-info p {
+  font-size: 0.9rem;
+  color: #999;
+}
+
+.contributor-stats {
+  text-align: right;
+}
+
+.contributor-stats p {
+  font-weight: 800;
+  color: #1a5f3f;
+  font-size: 1.3rem;
+}
+
+@media (max-width: 980px) {
+  .checkin-gallery {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .highlight-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .leaderboard-item {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .contributor-info {
+    margin-left: 0;
+  }
+
+  .contributor-stats {
+    text-align: center;
+  }
+}

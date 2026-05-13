@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Calendar | robinhoodarmy.com</title>
+  <link rel="icon" type="image/png" href="../assets/rha-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/dashboard/index.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-logo">
+      <a href="../index.html"><img src="../assets/rha-main.png" alt="Robin Hood Army"></a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../about.html">About Us</a></li>
+      <li><a href="../mission-sankalp-78.html">Mission Sankalp 78</a></li>
+      <li><a href="../volunteer-book.html">Book Slot</a></li>
+      <li><a href="../checkin.html">CheckIn</a></li>
+      <li><a href="../dashboard/index.html">Calendar</a></li>
+      <li><a href="../auth.html">Login</a></li>
+      <li><a href="../join-now.html" class="cta-nav">Join Now</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h1>Event Calendar</h1>
+    <p>Plan your next contribution — browse upcoming drives, filter by category, and never miss a chance to serve.</p>
+  </section>
+
+  <section class="cal-wrapper">
+    <aside class="cal-side">
+      <div class="cal-card">
+        <h3>Filter Categories</h3>
+        <div class="filter-list" id="filterList"></div>
+      </div>
+      <div class="cal-card">
+        <h3>View</h3>
+        <div class="view-toggle">
+          <button class="vbtn active" data-view="month">Month</button>
+          <button class="vbtn" data-view="list">List</button>
+        </div>
+      </div>
+      <div class="cal-card stats">
+        <h3>Quick Stats</h3>
+        <div class="qs"><span>Total Events</span><b id="qsTotal">0</b></div>
+        <div class="qs"><span>Upcoming</span><b id="qsUp">0</b></div>
+        <div class="qs"><span>Completed</span><b id="qsDone">0</b></div>
+        <div class="qs"><span>This Month</span><b id="qsMon">0</b></div>
+      </div>
+    </aside>
+
+    <main class="cal-main">
+      <div class="cal-toolbar">
+        <div class="cal-nav-row">
+          <button class="ctl" id="prevM">‹</button>
+          <h2 id="monthLabel"></h2>
+          <button class="ctl" id="nextM">›</button>
+          <button class="today-btn" id="todayBtn">Today</button>
+        </div>
+        <input type="search" id="searchEv" placeholder="Search events…" class="search-in">
+      </div>
+
+      <div class="cal-grid-wrap" id="monthView">
+        <div class="weekdays"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+        <div class="cal-grid" id="calGrid"></div>
+      </div>
+
+      <div class="list-view" id="listView" style="display:none"></div>
+    </main>
+  </section>
+
+  <!-- Event modal -->
+  <div class="modal-overlay" id="evModal" style="display:none">
+    <div class="modal-box">
+      <button class="modal-close" id="evClose">×</button>
+      <span class="ev-cat" id="mCat"></span>
+      <h2 id="mName"></h2>
+      <p class="ev-meta" id="mMeta"></p>
+      <p id="mDesc"></p>
+      <div class="ev-stats">
+        <div><b id="mSlots"></b><span>Slots Left</span></div>
+        <div><b id="mGoing"></b><span>Going</span></div>
+      </div>
+      <a href="#" id="mBook" class="btn btn-primary">Book This Slot</a>
+    </div>
+  </div>
+
+  <footer>
+    <img src="../assets/rha-main.png" alt="Robin Hood Army">
+    <p>A zero-fund, volunteer-driven nonprofit that donates food to the less fortunate by collecting surplus food from restaurants and communities.</p>
+    <p class="footer-copy">© 2026 Robin Hood Army. All Rights Reserved.</p>
+  </footer>
+
+  <script src="/script.js"></script>
+  <script src="/dashboard/index.js"></script>
+</body>
+</html>
