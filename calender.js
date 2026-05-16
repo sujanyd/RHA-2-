@@ -91,7 +91,7 @@ function openEv(ev){
   document.getElementById('mDesc').textContent = ev.desc;
   document.getElementById('mSlots').textContent = ev.slots;
   document.getElementById('mGoing').textContent = ev.going;
-  document.getElementById('mBook').href = `../volunteer-book.html?event=${ev.id}`;
+  document.getElementById('mBook').href = `volunteer-book.html?event=${ev.id}`;
   modal.style.display='grid';
 }
 
@@ -161,7 +161,7 @@ function render(){
           <h4>${ev.name}</h4>
           <p>📍 ${ev.loc} · ⏰ ${ev.time} · ${ev.slots} slots left</p>
         </div>
-        <a class="li-cta" href="../volunteer-book.html?event=${ev.id}">Book</a>`;
+        <a class="li-cta" href="volunteer-book.html?event=${ev.id}">Book</a>`;
       item.addEventListener('click',(e)=>{ if(!e.target.closest('.li-cta')) openEv(ev); });
       lv.appendChild(item);
     });
